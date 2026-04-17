@@ -1,0 +1,9 @@
+target/
+.idea/
+*.iml
+data/
+.mvn/wrapper/maven-wrapper.jar
+tools/
+*.log
+.DS_Store
+Thumbs.db
